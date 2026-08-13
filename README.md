@@ -1,4 +1,4 @@
-## Hi there 👋
+## Luke Smith is the Student Body President at the University of Wisconsin-Parkside
 
 <!--
 **lukesmithwi/lukesmithwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
